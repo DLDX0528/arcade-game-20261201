@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARFALL — Neon Harvest</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #070417;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(100vw, 160vh);
+    height: min(100vh, 62.5vw);
+    display: block;
+    background: #0a0624;
+    box-shadow: 0 0 60px rgba(0, 229, 255, 0.25);
+  }
+  #footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 6px 14px;
+    display: flex;
+    justify-content: space-between;
+    color: #9fb4d8;
+    font-size: 13px;
+    pointer-events: none;
+    background: rgba(6, 4, 20, 0.6);
+  }
+  #testlog {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    color: #39f5ff;
+    font: 12px monospace;
+    white-space: pre-wrap;
+    pointer-events: none;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="STARFALL Neon Harvest arcade game"></canvas>
+</div>
+<div id="footer">
+  <span>STARFALL — Neon Harvest • ← → or A D or mouse to fly</span>
+  <span id="mute-state">SOUND ON (M)</span>
+</div>
+<pre id="testlog"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
